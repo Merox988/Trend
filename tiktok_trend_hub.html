@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TikTok Trend Hub</title>
+  <style>
+    /* General Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: #000;
+      color: #fff;
+      line-height: 1.6;
+    }
+
+    h1, h2 {
+      font-weight: bold;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(135deg, #FE2C55, #25F4EE);
+      text-align: center;
+      padding: 80px 20px;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      margin-bottom: 20px;
+    }
+
+    .btn {
+      background: #000;
+      color: #fff;
+      border: 2px solid #fff;
+      padding: 12px 25px;
+      font-size: 1rem;
+      border-radius: 30px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #fff;
+      color: #000;
+    }
+
+    /* Section */
+    section {
+      padding: 60px 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    section h2 {
+      text-align: center;
+      margin-bottom: 40px;
+      font-size: 2rem;
+      color: #25F4EE;
+    }
+
+    /* Grid Cards */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #111;
+      border: 2px solid #FE2C55;
+      border-radius: 15px;
+      padding: 20px;
+      text-align: center;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 0 15px #FE2C55;
+    }
+
+    /* Footer */
+    footer {
+      background: linear-gradient(135deg, #25F4EE, #FE2C55);
+      text-align: center;
+      padding: 40px 20px;
+      margin-top: 40px;
+    }
+
+    footer input[type="email"] {
+      padding: 10px;
+      border-radius: 20px;
+      border: none;
+      width: 250px;
+      margin-right: 10px;
+    }
+
+    footer button {
+      padding: 10px 20px;
+      border: none;
+      border-radius: 20px;
+      background: #000;
+      color: #fff;
+      cursor: pointer;
+    }
+
+    footer button:hover {
+      background: #fff;
+      color: #000;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Hero -->
+  <div class="hero">
+    <h1>🚀 What’s Viral on TikTok Right Now</h1>
+    <p>Stay ahead of the hype. Discover trending sounds, hashtags, and challenges — updated daily.</p>
+    <button class="btn">Get Trend Alerts</button>
+  </div>
+
+  <!-- Trending Hashtags -->
+  <section>
+    <h2>🔥 Trending Hashtags</h2>
+    <div class="grid">
+      <div class="card">#WaitWhat – Reaction videos blowing up</div>
+      <div class="card">#GlowUp2025 – Transformation edits trending</div>
+      <div class="card">#CapCutTrend – Fast edits with viral sound effects</div>
+    </div>
+  </section>
+
+  <!-- Viral Sounds -->
+  <section>
+    <h2>🎶 Viral Sounds</h2>
+    <div class="grid">
+      <div class="card">Song A – Used in 2M+ videos</div>
+      <div class="card">Song B – Perfect for memes</div>
+      <div class="card">Song C – Trending in September</div>
+    </div>
+  </section>
+
+  <!-- Challenges -->
+  <section>
+    <h2>🎭 Challenges & Memes</h2>
+    <div class="grid">
+      <div class="card">“Wait…What?!” Reaction Challenge</div>
+      <div class="card">The Flash Cut Challenge</div>
+      <div class="card">Before/After Glow-Up Challenge</div>
+    </div>
+  </section>
+
+  <!-- Creator Spotlight -->
+  <section>
+    <h2>📈 Creator Spotlight</h2>
+    <div class="grid">
+      <div class="card">@username – Dance Challenges</div>
+      <div class="card">@username – Comedy Skits</div>
+      <div class="card">@username – Fashion Glow-Ups</div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <h2>💌 Get Weekly TikTok Trend Alerts</h2>
+    <input type="email" placeholder="Enter your email">
+    <button>Subscribe</button>
+    <p style="margin-top:20px;">© 2025 TikTok Trend Hub</p>
+  </footer>
+
+</body>
+</html>
